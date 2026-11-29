@@ -195,6 +195,12 @@ export const skills = [
 
 export const certifications = [
   {
+    name: "Generative AI Leader (Foundational)",
+    issuer: "Google Cloud",
+    date: "November 2026",
+    url: "https://www.credly.com/badges/65034bca-ace6-4fda-a11f-e627ac816e99/public_url",
+  },
+  {
     name: "Supervised Machine Learning: Regression and Classification",
     issuer: "Stanford University and DeepLearning.AI (Coursera)",
     date: "January 2025",
